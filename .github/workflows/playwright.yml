@@ -41,7 +41,7 @@ jobs:
 
       with:
 
-        creds: ${{ secrets.AZURE_CREDENTIALS }}
+        creds: ${{ secrets.AZURETEST }}
 
     - name: Run Playwright tests
 
