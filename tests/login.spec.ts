@@ -23,7 +23,7 @@ test('logs in with valid credentials and opens the shop', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Shop Name' })).toBeVisible();
 });
 
-test('purchases an iPhone X for delivery to Chicago', async ({ page }) => {
+test('purchases an iPhone X for delivery to Chicago', { tag: '@iphone-x-chicago' }, async ({ page }) => {
   const password = getPassword();
   await page.goto('https://rahulshettyacademy.com/loginpagePractise/');
   await page.getByRole('textbox', { name: 'Username:' }).fill('rahulshettyacademy');

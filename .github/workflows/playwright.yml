@@ -33,6 +33,8 @@ jobs:
         env:
           PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
           LOGIN_PASSWORD: ${{ secrets.LOGIN_PASSWORD }}
+          API_TEST_EMAIL: ${{ secrets.API_TEST_EMAIL }}
+          API_TEST_PASSWORD: ${{ secrets.API_TEST_PASSWORD }}
         run: npx playwright test --config=playwright.service.config.ts --workers=4
 
       - uses: actions/upload-artifact@v4
